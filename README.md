@@ -10,7 +10,9 @@ Daftar catatan perintah (*command*) dan konfigurasi sistem Linux Gw.
 
 | No | Nama | Link |
 | :-: | :--- | :---: |
-| 1 | **Pear OS** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/My-Command-Linux/Pear-os.md) |
+| 1 | **Mint** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/My-Command-Linux/Pear-os.md) |
+| 2 | **Pear OS** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/My-Command-Linux/Pear-os.md) |
+
 
 ---
 
