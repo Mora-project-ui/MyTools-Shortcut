@@ -46,4 +46,8 @@ MyTools-Shortcut/
 │   ├── Self Edit.md
 │   ├── poster.md
 │   └── typography.md
+│   └── CC-CG.md
+└── .gitignore
+└── LICENSE
 └── README.md
+
