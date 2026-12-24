@@ -28,6 +28,7 @@ Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per ka
 | 4 | **Self Edit** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/Self%20Edit.md) |
 | 5 | **poster** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/poster.md) |
 | 6 | **typography** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/typography.md) |
+| 6 | **Color Correction/Color Grading** | [MINIMAL NGE CR]() |
 
 ---
 
