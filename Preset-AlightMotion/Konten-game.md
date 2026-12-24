@@ -9,7 +9,7 @@ Kumpulan *backup* link preset dan template untuk **Konten Game** (Alight Motion 
 | No | Nama Preset | Direct Link (AM / CapCut) | File XML (Drive) | Preview |
 | :-: | :--- | :---: | :---: | :---: |
 | 1 | **Tip-Toe** | [CapCut Template](https://www.capcut.com/tv2/ZSyDqrEdG/) | - | - |
-| 2 | **Beauty and the Bear** | [Import Preset](https://alightcreative.com/am/share/u/r3dC7ksmctPlz5t8n0eIaGdvAQZ2/p/ijS9sCZNc7-4e4886dcf9f6e3c5) | [Download XML](https://drive.google.com/file/d/1PC_5N-HPHDaaKMpyXH3wjOrgRQLkLsfl/view?usp=drivesdk) | [TikTok](https://vm.tiktok.com/ZSH3PLr7cMTk8-UG9CZ/) |
+| 2 | **Beauty and the Beat** | [Import Preset](https://alightcreative.com/am/share/u/r3dC7ksmctPlz5t8n0eIaGdvAQZ2/p/ijS9sCZNc7-4e4886dcf9f6e3c5) | [Download XML](https://drive.google.com/file/d/1PC_5N-HPHDaaKMpyXH3wjOrgRQLkLsfl/view?usp=drivesdk) | [TikTok](https://vm.tiktok.com/ZSH3PLr7cMTk8-UG9CZ/) |
 | 3 | **Somebody's Pleasure** | [CapCut Template](https://www.capcut.com/tv2/ZSGKsr3Ma/) | - | - |
 | 4 | **Terlalu Banyak Bacot** | [Import Preset](https://alightcreative.com/am/share/u/nYQeX94nYCekBpEJwcGq1Bj16Jq2/p/CLUomBSGVY-4e354cc6f6de2f81) | [Download XML](https://drive.google.com/file/d/16WdhGxYv7sss8yhWSCHwL1wv_9r9U83P/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSfQnXvUA/) |
 | 5 | **Don't Go** | [Import Preset](https://alightcreative.com/am/share/u/aOh4os8jmcU1zlJWtgQYrrHRbue2/p/ft4aeWbsv4-c19b0d785f9c84e4) | - | - |
@@ -21,6 +21,11 @@ Kumpulan *backup* link preset dan template untuk **Konten Game** (Alight Motion 
 | 11 | **Kicau x Preman Pensiun** | [Import Preset](https://alightcreative.com/am/share/u/mqurgOYtaVQM3r7QsIRPKrwMYer1/p/JJbCYt5Vhy-38399fe2c7d760f4?source=link) | - | [TikTok](https://vt.tiktok.com/ZS97D2QYe/) |
 | 12 | **Poqe-Poqe** | [Import Preset](https://alight.link/egKpED3BCbrw6vvL8) | [Download XML](https://drive.google.com/file/d/1-BUD8TGfCsB2Y0OTfzytYshMrZdt_uxh/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSxCtJ8KY/) |
 | 13 | **JJ Old Pamer Skin** | [Import Preset](https://alightcreative.com/am/share/u/k44GJfvjpUgThwXddtpwihdUDn02/p/KkGq6rgogF-5ce01f896348f563) | - | - |
+| 14 | **YOU - BOL4** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/Lny9mqmcfa-9a00f712dd124793) | - | [TikTok](https://vt.tiktok.com/ZSS58XQcJ/) |
+| 15 | **Love Countdown - Nayeon** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/oTYqIJwgxk-a855f09195382739) | - | [TikTok](https://vt.tiktok.com/ZSSefVAuB/) |
+| 16 | **Confident - Justin Bieber** | [Import Preset](https://alightcreative.com/am/share/u/R9CCRO15wHQMfYgR2AaqNAiwitA3/p/9nZg0iDRYt-cb69d8f6ebd7c7e2) | - | [TikTok](https://vt.tiktok.com/ZSrvNrHqc/) |
+| 17 | **teruntuk mia - nuh** | [Import Preset](https://alightcreative.com/am/share/u/R9CCRO15wHQMfYgR2AaqNAiwitA3/p/SDlAvN85XS-4e21c10ec4cc0949) | - | [TikTok](https://vt.tiktok.com/ZSh5vmRLn/) |
+| 18 | **Feels - Calvin Harris** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/xnHZHsywV8-81c2023939da024e) | [Download XML](https://drive.google.com/file/d/1ez-aT5YpHJCXnR5Z8eUKejPwtvkp3yXv/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZShERDjEt/) |
 
 ---
 
