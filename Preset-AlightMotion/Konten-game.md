@@ -31,7 +31,11 @@ Kumpulan *backup* link preset dan template untuk **Konten Game** (Alight Motion 
 | 21 | **Just a Friend to You** | [Import Preset](https://alightcreative.com/am/share/u/BKBULasZ1vSiZTpb7FiqryQqZ4S2/p/jg38fGsKpo-87849ba6188d9d4c) | - | [TikTok](https://vt.tiktok.com/ZSMQbYtDr/) |
 | 22 | **BMF - SZA** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/SKLCMsWDyl-ae6e28ab3974ea2f) | - | [TikTok](https://vt.tiktok.com/ZSfkETrCN/) |
 | 23 | **Last chrismas [MINECRAFT STYLE]** | [Nih Preset Nya](https://alightcreative.com/am/share/u/KVePUxoqqqeQMeQo7SqlzZ8Yl502/p/YXeSLsPe6r-06952c25f750760b) | - | [TikTok](https://vt.tiktok.com/ZSfwdWsQ7/) |
-
+| 24 | **am i bothering you? - reality club** | [Keren Nih](https://alightcreative.com/am/share/u/KVePUxoqqqeQMeQo7SqlzZ8Yl502/p/UHnEoHgFnK-513330a62dcbc43f) | [XML Nya]( https://drive.google.com/file/d/1iRLH5QyhuRSxbwh6lDsqraiH5hzWad3t/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSfUfGkrV/) |
+| 25 | **Not cute anymore - ILLIT** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/qUbvQxT21y-0957c69850a07484) | - | [TikTok](https://vt.tiktok.com/ZS5JFrKrU/) |
+| 26 | **I tought i saw your faceT** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/lKDUa3ZMD1-99d1929017066c5e) | - | [TikTok](https://vt.tiktok.com/ZS5d89fCy/) |
+| 27 | **Bittersweet - Madison Beer** | [Calm Tapi Keren jir](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/IhK0MOGj94-77d04c3c3f846679) | - | [TikTok](https://vt.tiktok.com/ZS5R1nnDp/) |
+| 28 | **Treasure - Bruno mars [PRESET BERAT]** | [HP Kalian Mungkin Gk Kuat](https://alightcreative.com/am/share/u/XcTSuZxHdIUdW2LzioNqIs4dy182/p/UbuybBL6Fe-499dd31c35387988) | - | [TikTok](https://vt.tiktok.com/ZSQu2JTxf/) |
 
 
 
