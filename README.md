@@ -6,7 +6,7 @@ Kumpulan arsip, *backup* preset, dan *shortcut* perintah Linux pribadi agar lebi
 
 ## 🐧 1. Command Linux
 
-Daftar catatan perintah (*command*) dan konfigurasi sistem Linux.
+Daftar catatan perintah (*command*) dan konfigurasi sistem Linux Gw.
 
 | No | Nama | Link |
 | :-: | :--- | :---: |
