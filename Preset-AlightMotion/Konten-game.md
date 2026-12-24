@@ -1,0 +1,30 @@
+# 🎮 Preset Konten Game — Alight Motion & CapCut
+
+Kumpulan *backup* link preset dan template untuk **Konten Game** (Alight Motion & CapCut).
+
+---
+
+## 📂 Daftar Preset
+
+| No | Nama Preset | Direct Link (AM / CapCut) | File XML (Drive) | Preview |
+| :-: | :--- | :---: | :---: | :---: |
+| 1 | **Tip-Toe** | [CapCut Template](https://www.capcut.com/tv2/ZSyDqrEdG/) | - | - |
+| 2 | **Beauty and the Bear** | [Import Preset](https://alightcreative.com/am/share/u/r3dC7ksmctPlz5t8n0eIaGdvAQZ2/p/ijS9sCZNc7-4e4886dcf9f6e3c5) | [Download XML](https://drive.google.com/file/d/1PC_5N-HPHDaaKMpyXH3wjOrgRQLkLsfl/view?usp=drivesdk) | [TikTok](https://vm.tiktok.com/ZSH3PLr7cMTk8-UG9CZ/) |
+| 3 | **Somebody's Pleasure** | [CapCut Template](https://www.capcut.com/tv2/ZSGKsr3Ma/) | - | - |
+| 4 | **Terlalu Banyak Bacot** | [Import Preset](https://alightcreative.com/am/share/u/nYQeX94nYCekBpEJwcGq1Bj16Jq2/p/CLUomBSGVY-4e354cc6f6de2f81) | [Download XML](https://drive.google.com/file/d/16WdhGxYv7sss8yhWSCHwL1wv_9r9U83P/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSfQnXvUA/) |
+| 5 | **Don't Go** | [Import Preset](https://alightcreative.com/am/share/u/aOh4os8jmcU1zlJWtgQYrrHRbue2/p/ft4aeWbsv4-c19b0d785f9c84e4) | - | - |
+| 6 | **One in a Million** | [Import Preset](https://alightcreative.com/am/share/u/syzxwG88vMgmW7DjV1w90E4Jhiz2/p/IfX0NovU1o-681d5dafcb15b0bd) | [Download XML](https://drive.google.com/file/d/1lmNpgTVTtHtJ-_BQCmzDzHaVSTggjpNi/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSPrENF5m/) |
+| 7 | **I Like Your Eyes** | [Solo](https://alightcreative.com/am/share/u/bkjjZEpnyCT98jwZZbKnvswEbrJ2/p/mktzz6V7jd-7fca0e5a04d5add4?source=link) · [Collab](https://alightcreative.com/am/share/u/bkjjZEpnyCT98jwZZbKnvswEbrJ2/p/cVxekmjSTw-ab7bf03592f83c23?source=link) | [Solo](https://drive.google.com/file/d/1Et3L9GomU7UcJy1k4t5MV2uS20JJRpBY/view?usp=drivesdk) · [Collab](https://drive.google.com/file/d/1YpwtmDPuuQKi5-PrxkNTZxQamY9sH1UA/view?usp=drivesdk) | - |
+| 8 | **Duo Plenger** | [T1](https://alightcreative.com/am/share/u/w5svM0cdWWZ65OKrLvOnvJCIqtq2/p/O4YS6hZ74l-011fd2881ff15e7a) · [T2](https://alightcreative.com/am/share/u/w5svM0cdWWZ65OKrLvOnvJCIqtq2/p/KDwnjkBt8S-e13f9774f847136d) | [Download XML](https://drive.google.com/file/d/1kKtypwDoHQZdFzwONHEyJy7TuM_yNcWS/view?usp=drivesdk) | [TikTok](https://vm.tiktok.com/ZS9eW6jp7rntB-p9HmD/) |
+| 9 | **Secret Door** | [Import Preset](https://alightcreative.com/am/share/u/aOh4os8jmcU1zlJWtgQYrrHRbue2/p/RomugYOd1P-d0db111222ee5cfc) | [Download XML](https://drive.google.com/drive/folders/1Y2iXR4ea8m_bni_rCdchbyd8s8RuRSFH) | [TikTok](https://vt.tiktok.com/ZSmK1LjeK/) |
+| 10 | **Sayang Dengarlah Permintaanku** | [Import Preset](https://alightcreative.com/am/share/u/DIvCY2gRcVWIRyiw11kTJh3r71x1/p/nnIpxsSZe3-f6f132a16f2633f9) | - | [TikTok](https://vt.tiktok.com/ZSuwe7YSx/) |
+| 11 | **Kicau x Preman Pensiun** | [Import Preset](https://alightcreative.com/am/share/u/mqurgOYtaVQM3r7QsIRPKrwMYer1/p/JJbCYt5Vhy-38399fe2c7d760f4?source=link) | - | [TikTok](https://vt.tiktok.com/ZS97D2QYe/) |
+| 12 | **Poqe-Poqe** | [Import Preset](https://alight.link/egKpED3BCbrw6vvL8) | [Download XML](https://drive.google.com/file/d/1-BUD8TGfCsB2Y0OTfzytYshMrZdt_uxh/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSxCtJ8KY/) |
+| 13 | **JJ Old Pamer Skin** | [Import Preset](https://alightcreative.com/am/share/u/k44GJfvjpUgThwXddtpwihdUDn02/p/KkGq6rgogF-5ce01f896348f563) | - | - |
+
+---
+
+## 🛠️ Cara Menggunakan
+* **Via Direct Link (AM / 5MB):** Pastikan aplikasi **Alight Motion** sudah terpasang, lalu klik **Import Preset** (untuk *Duo Plenger*, impor berurutan dari **T1** lalu **T2**).
+* **Via CapCut Template:** Klik **CapCut Template** untuk langsung membuka template di aplikasi **CapCut**.
+* **Via XML (Drive):** Unduh file `.xml` dari Google Drive, lalu bagikan/impor ke aplikasi Alight Motion.
