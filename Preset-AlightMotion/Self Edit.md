@@ -18,7 +18,7 @@ Kumpulan *backup* link preset **Self Edit** (Direct Link 5MB, XML, & Preview) un
 | 8 | **Takkan Terganti** | [Cocok Buat Story Sad](https://alightcreative.com/am/share/u/xvb2cYYPksdmh7RTtqn3rUYH0hG3/p/EYg2flqAH2-5b864e29e371b2d5) | [Download XML](https://drive.google.com/file/d/1uwvcZlUq-SA4cuAjFubbQQrLE6IyuxgO/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGHSUHwC/) |
 | 9 | **DJ Good Life x Ela Ela Ela MPL** | [Import Preset](https://alightcreative.com/am/share/u/lixDHP1HKmdxM75FpfXP9QzUwZb2/p/NhTwwPbS8y-457548d2b7449cae) | [Download XML](https://drive.google.com/file/d/1RXZT9AmhTqHpfNx8PUTdHFCoFonNN9n3/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSG7MfSTX/) |
 | 10 | **Emang Kamu Pernah Bahagia?** | [Preset](https://alightcreative.com/am/share/u/eyNGrP0obdNAyJ0mbbUyw2FzOtJ3/p/Kt4KalmqzU-8b20479df14479df) | [UKURAN 9:16](https://drive.google.com/file/d/1JDW_B1wX1UewW0fIBAHGkwBJ7E0CCwTo/view?usp=drivesdk) > [UKURAN 1:1](https://drive.google.com/file/d/1nxhdIMU2z4eFaLWop7o5qq2J7YEfy5GG/view?usp=drivesdk)| [TikTok](https://vt.tiktok.com/ZSGo15frF/) |
-
+| 11 | **Mereka punya cinta tapi, gw kapan ya🗿** | [PENGEN BIKIN🗿](https://alightcreative.com/am/share/u/dlVThxKwTCf1tymYGhH7QeCoqsO2/p/JYCcuocDSP-f34bdb87313561b5) | [UKURAN 9:16](https://drive.google.com/file/d/1eB0F2geTN6RyqkYWb4T1QFgDTOOx3t3S/view?usp=drivesdk) > [UKURAN 1:1](https://drive.google.com/file/d/1xFTCQPnWbE2GJczlu4HC8sE7EDeAHwxL/view?usp=drivesdk)| [TikTok](https://vt.tiktok.com/ZSGoH2T9W/) |
 
 
 ---
