@@ -10,6 +10,9 @@ Kumpulan *backup* link preset **Intro** untuk **Alight Motion**.
 | :-: | :--- | :---: |
 | 1 | **Intro Cute** | [Import Preset](https://alightcreative.com/am/share/u/aOh4os8jmcU1zlJWtgQYrrHRbue2/p/Tmz4ERe7xf-943b262d5eb965c7) |
 | 2 | **Preset Intro Marga Editor** | [Import Preset](https://alightcreative.com/am/share/u/LIlhjZ8xZlhpDy22OAVsHMekIK82/p/ab4n0TohWG-9018649b66f1ea91) |
+| 2 | **Intro Loading PP TikTok** | [Import Preset](https://alightcreative.com/am/share/u/aOh4os8jmcU1zlJWtgQYrrHRbue2/p/JDSP4uiXfA-9187b7ebf936af37) |
+
+
 
 ---
 
