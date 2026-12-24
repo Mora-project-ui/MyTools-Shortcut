@@ -38,6 +38,7 @@ Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per ka
 MyTools-Shortcut/
 ├── My-Command-Linux/
 │   └── Pear-os.md
+│   └── Mint.md
 ├── Preset-AlightMotion/
 │   ├── GFX-Neon-style.md
 │   ├── Intro.md
