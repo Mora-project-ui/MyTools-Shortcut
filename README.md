@@ -18,8 +18,15 @@ Daftar catatan perintah (*command*) dan konfigurasi sistem Linux Gw.
 
 ## 🎬 2. Preset & Template (Alight Motion)
 
-Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per kategori.
+<div align="center">
+  <p><b>Kalau kalian nggak bisa edit sendiri, mending order lewat sini 🗿</b></p>
+  <a href="https://wa.me/6281553766601?text=Halo+kak+mau+order+jasa+edit+saya+mendapatkan+info+dari+Github+Punya+Kk">
+    <img src="https://img.shields.io/badge/ORDER_JASA_EDIT-WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=161B22" alt="Order Jasa Edit via WhatsApp" />
+  </a>
+</div>
 
+---
+Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per kategori.
 | No | Nama File / Kategori | Link |
 | :-: | :--- | :---: |
 | 1 | **GFX-Neon-style** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/GFX-Neon-style.md) |
@@ -28,7 +35,7 @@ Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per ka
 | 4 | **Self Edit** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/Self%20Edit.md) |
 | 5 | **poster** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/poster.md) |
 | 6 | **typography** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/typography.md) |
-| 6 | **Color Correction/Color Grading** | [MINIMAL NGE CR JIRR](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/CC-CG.md) |
+| 7 | **Color Correction/Color Grading** | [MINIMAL NGE CR JIRR](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/CC-CG.md) |
 
 ---
 
