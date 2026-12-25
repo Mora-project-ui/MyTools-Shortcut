@@ -36,7 +36,7 @@ Kumpulan *backup* link preset dan template untuk **Konten Game** (Alight Motion 
 | 26 | **I tought i saw your faceT** | [Import Preset](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/lKDUa3ZMD1-99d1929017066c5e) | - | [TikTok](https://vt.tiktok.com/ZS5d89fCy/) |
 | 27 | **Bittersweet - Madison Beer** | [Calm Tapi Keren jir](https://alightcreative.com/am/share/u/WuUQmbZ25GgaKptnP0aDCOxYczV2/p/IhK0MOGj94-77d04c3c3f846679) | - | [TikTok](https://vt.tiktok.com/ZS5R1nnDp/) |
 | 28 | **Treasure - Bruno mars [PRESET BERAT]** | [HP Kalian Mungkin Gk Kuat](https://alightcreative.com/am/share/u/XcTSuZxHdIUdW2LzioNqIs4dy182/p/UbuybBL6Fe-499dd31c35387988) | - | [TikTok](https://vt.tiktok.com/ZSQu2JTxf/) |
-
+| 28 | **JIKA MEMANG** | [Preset 5MB](https://alightcreative.com/am/share/u/grxSjRWgo2c2UU2eH6Lu66JafW03/p/I1c8HSAYSJ-2ee99603c1e0f9ba?source=link) | - | [TikTok](https://vt.tiktok.com/ZSte5RTTD/) |
 
 
 
