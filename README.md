@@ -45,7 +45,7 @@ MyTools-Shortcut/
 │   ├── Konten-game.md
 │   ├── Self Edit.md
 │   ├── poster.md
-│   └── typography.md
+│   ├── typography.md
 │   └── CC-CG.md
 └── .gitignore
 └── LICENSE
