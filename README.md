@@ -16,7 +16,7 @@ Daftar catatan perintah (*command*) dan konfigurasi sistem Linux Gw.
 
 ---
 
-## 🎬 2. Preset & Template (Alight Motion)
+## 🎬 2. Preset & Template (Alight Motion\CapCut)
 
 <div align="center">
   <p><b>Kalau kalian nggak bisa edit sendiri, mending order lewat sini 🗿</b></p>
