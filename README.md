@@ -36,6 +36,9 @@ Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per ka
 | 5 | **poster** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/poster.md) |
 | 6 | **typography** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/typography.md) |
 | 7 | **Color Correction/Color Grading** | [MINIMAL NGE CR JIRR](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/CC-CG.md) |
+| 8 | **Character Edit** | [Buka File](https://github.com/Mora-project-ui/MyTools-Shortcut/blob/main/Preset-AlightMotion/Character%20Edit.md) |
+
+
 
 ---
 
@@ -49,6 +52,7 @@ MyTools-Shortcut/
 ├── Preset-AlightMotion/
 │   ├── GFX-Neon-style.md
 │   ├── Intro.md
+│   ├── Character Edit
 │   ├── Konten-game.md
 │   ├── Self Edit.md
 │   ├── poster.md
