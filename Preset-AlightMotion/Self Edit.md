@@ -21,7 +21,7 @@ Kumpulan *backup* link preset **Self Edit** (Direct Link 5MB, XML, & Preview) un
 | 11 | **Mereka punya cinta tapi, gw kapan ya🗿** | [PENGEN BIKIN🗿](https://alightcreative.com/am/share/u/dlVThxKwTCf1tymYGhH7QeCoqsO2/p/JYCcuocDSP-f34bdb87313561b5) | [UKURAN 9:16](https://drive.google.com/file/d/1eB0F2geTN6RyqkYWb4T1QFgDTOOx3t3S/view?usp=drivesdk) > [UKURAN 1:1](https://drive.google.com/file/d/1xFTCQPnWbE2GJczlu4HC8sE7EDeAHwxL/view?usp=drivesdk)| [TikTok](https://vt.tiktok.com/ZSGoH2T9W/) |
 | 12 | **DJ Dalinda+Glitch** | [Import Preset](https://alightcreative.com/am/share/u/hCUNxFYdPEZi6P1pV1szCL8fziI3/p/ZkiXA98ke4-41cc91a96b6825f3) | Gk Mood | [TikTok](https://vt.tiktok.com/ZSteAyYyM/) |
 | 13 | **Aura Farming** | [Import Preset](https://alightcreative.com/am/share/u/ev8GbEfpuwVoNmYt9VnbylAxV3M2/p/1SfSryulan-8c58eed591ddb7e6) | - | [TikTok](https://vt.tiktok.com/ZSpQTGFQq/) |
-| 14 | **Lost Control (New Year - New me** | [Keren Konsepnya](https://alightcreative.com/am/share/u/LfCTBCxZZXTy8I2N3fas1uR1v502/p/59mPkA56gN-794710558284885d) | - | [TikTok](https://vt.tiktok.com/ZStNGDYqr/) |
+| 14 | **Lost Control (New Year - New me)** | [Keren Konsepnya](https://alightcreative.com/am/share/u/LfCTBCxZZXTy8I2N3fas1uR1v502/p/59mPkA56gN-794710558284885d) | - | [TikTok](https://vt.tiktok.com/ZStNGDYqr/) |
 
 
 
