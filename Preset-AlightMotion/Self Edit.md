@@ -22,7 +22,7 @@ Kumpulan *backup* link preset **Self Edit** (Direct Link 5MB, XML, & Preview) un
 | 12 | **DJ Dalinda+Glitch** | [Import Preset](https://alightcreative.com/am/share/u/hCUNxFYdPEZi6P1pV1szCL8fziI3/p/ZkiXA98ke4-41cc91a96b6825f3) | Gk Mood | [TikTok](https://vt.tiktok.com/ZSteAyYyM/) |
 | 13 | **Aura Farming** | [Import Preset](https://alightcreative.com/am/share/u/ev8GbEfpuwVoNmYt9VnbylAxV3M2/p/1SfSryulan-8c58eed591ddb7e6) | - | [TikTok](https://vt.tiktok.com/ZSpQTGFQq/) |
 | 14 | **Lost Control (New Year - New me)** | [Keren Konsepnya](https://alightcreative.com/am/share/u/LfCTBCxZZXTy8I2N3fas1uR1v502/p/59mPkA56gN-794710558284885d) | - | [TikTok](https://vt.tiktok.com/ZStNGDYqr/) |
-
+| 15 | **AKUN UNTUK KAMU,KAMU UNTUK SIAPA?** | [PRESET](https://alightcreative.com/am/share/u/xOsQUtpxo6M7z2ELNiEQ9pB0LAJ2/p/c3yoLWAXbx-3422bc12c0003473) > [CAPCUT](https://www.capcut.com/tv2/ZSt2BxU8X/) | [XML](https://drive.google.com/file/d/1kg-TpUA6leQMG6E3EyDhnKpymlk3OAu3/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSt24yY3j/) |
 
 
 
