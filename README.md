@@ -59,6 +59,7 @@ MyTools-Shortcut/
 │   ├── typography.md
 │   └── CC-CG.md
 ├──.gitignore
+├── LICENSE-ID.md
 ├── LICENSE
 └── README.md
 
