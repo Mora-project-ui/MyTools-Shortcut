@@ -1,18 +1,50 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# =========================
+# OS Generated Files
+# =========================
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
 
-# Other files and folders
-.settings/
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# macOS (jaga-jaga kalau pernah buka di macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+
+# =========================
+# Temporary & Backup Files
+# =========================
+*.tmp
+*.temp
+*.log
+*.cache
+*.orig
+*.rej
+
+# =========================
+# Local Notes / Private
+# =========================
+draft/
+private/
+secret*
+*.env
