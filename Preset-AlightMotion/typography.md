@@ -18,6 +18,8 @@ Kumpulan *backup* link preset **Typography & Lirik** (Direct Link 5MB, XML, & Pr
 | 8 | **Dimabuk Cinta** | [Import Preset](https://alightcreative.com/am/share/u/8JljdjmENhXpTkjLTNxdPOqXJ2z2/p/laV0kTSrz5-8100c000ce057161) | [XML](https://drive.google.com/file/d/1wT4_o-dqqudaJGNYs-XQY7kFNCY0rpwa/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGER5Q47/) |
 | 9 | **1K Lawan 2** | [Import Preset](https://alightcreative.com/am/share/u/8JljdjmENhXpTkjLTNxdPOqXJ2z2/p/FRcc4JRfCX-31a48463a6b918a9) | [XML](https://drive.google.com/file/d/1rMGaMq4LpLBKjm-RdkXaUFyD9xgwoTDR/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGE8dx6f/) |
 | 10 | **SAY GOODBYE TO HIM** | [KECE JIR](https://alightcreative.com/am/share/u/CgoqksA7Qrh8g4a2PnI5yK6XpVx1/p/7KT8nPv90B-83811c2d27690d37?source=qr) | - | [TikTok](https://vt.tiktok.com/ZStrffb4F/) |
+| 11 | **Beautiful - Bazzi 🎶** | [KEREN PARAH](https://alightcreative.com/am/share/u/LqGQGJ454RNwr3Hg1OBHl5Ns2tH3/p/4W2qCYPPx2-91cef6b053751da6) | - | [YouTube](https://youtu.be/8lmYTgeT584?si=WslglHguYVrz9p5S) > [TikTok](https://vt.tiktok.com/YSKQwTAUY/) |
+
 
 
 
