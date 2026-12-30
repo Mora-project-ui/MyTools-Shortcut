@@ -17,6 +17,9 @@ Kumpulan *backup* link preset **Typography & Lirik** (Direct Link 5MB, XML, & Pr
 | 7 | **MY TYPE 😘** | [Import Preset](https://alightcreative.com/am/share/u/8JljdjmENhXpTkjLTNxdPOqXJ2z2/p/ePD9uz2wNU-8bc3371a9b3e6f74) | [XML Nya](https://drive.google.com/file/d/1r7ngH_nSnIa32j5ZnZlit8noMABdDkuO/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGERFvf9/) |
 | 8 | **Dimabuk Cinta** | [Import Preset](https://alightcreative.com/am/share/u/8JljdjmENhXpTkjLTNxdPOqXJ2z2/p/laV0kTSrz5-8100c000ce057161) | [XML](https://drive.google.com/file/d/1wT4_o-dqqudaJGNYs-XQY7kFNCY0rpwa/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGER5Q47/) |
 | 9 | **1K Lawan 2** | [Import Preset](https://alightcreative.com/am/share/u/8JljdjmENhXpTkjLTNxdPOqXJ2z2/p/FRcc4JRfCX-31a48463a6b918a9) | [XML](https://drive.google.com/file/d/1rMGaMq4LpLBKjm-RdkXaUFyD9xgwoTDR/view?usp=drivesdk) | [TikTok](https://vt.tiktok.com/ZSGE8dx6f/) |
+| 10 | **SAY GOODBYE TO HIM** | [KECE JIR](https://alightcreative.com/am/share/u/CgoqksA7Qrh8g4a2PnI5yK6XpVx1/p/7KT8nPv90B-83811c2d27690d37?source=qr) | - | [TikTok](https://vt.tiktok.com/ZStrffb4F/) |
+
+
 
 
 
