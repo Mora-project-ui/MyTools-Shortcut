@@ -21,6 +21,11 @@ Kumpulan *backup* link preset **Typography & Lirik** (Direct Link 5MB, XML, & Pr
 | 11 | **Beautiful - Bazzi 🎶** | [KEREN PARAH](https://alightcreative.com/am/share/u/LqGQGJ454RNwr3Hg1OBHl5Ns2tH3/p/4W2qCYPPx2-91cef6b053751da6) | - | [YouTube](https://youtu.be/8lmYTgeT584?si=WslglHguYVrz9p5S) > [TikTok](https://vt.tiktok.com/YSKQwTAUY/) |
 | 12 | **KASIH ARAHAN** | [KECE JIR](https://alightcreative.com/am/share/u/LfWK3Clb9MRK0kGBwYLCid18DPu1/p/NOjK34mqpo-666f3aa3f12fe77b) | - | [TikTok](https://vt.tiktok.com/YSJJxHG8gA/) > [TikTok](https://vt.tiktok.com/YSJ1M5UYcT/) |
 | 13 | **typo x JJ Dola (JJ PUTAR🗿)** | [Import Preset](https://alightcreative.com/am/share/u/LqGQGJ454RNwr3Hg1OBHl5Ns2tH3/p/llBwLAYfc9-d0b744b4c35ff5f5) | [Sound](https://drive.google.com/file/d/1AyRaFA3n0h8dsbNod0mAURKhbw68jy43/view) > [XML](https://drive.google.com/drive/folders/1AwrJceD5Op8bEU88PcbB3AFl0W98-QC0) | [TikTok](https://vt.tiktok.com/YSJdVrLwvC/) > [YouTube](https://www.youtube.com/watch?v=YRTcBiwPj7g) |
+| 14 | **HANYA KU TAU!** | [LUMAYAN KECE SIH](https://alightcreative.com/am/share/u/eNjyW5v0QSeBNzrNDQiAaYTZJvE2/p/uY0Ci2J55q-8c359889834dd62b) | - | [TikTok](https://vt.tiktok.com/YSJYKGURUp/) |
+| 15 | **Gak Gak, Gak Kuat 😋** | [LUMAYAN KECE SIH](https://alightcreative.com/am/share/u/eNjyW5v0QSeBNzrNDQiAaYTZJvE2/p/3w3Nror68R-63266c74d49c2c9e) | - | [TikTok](https://vt.tiktok.com/YSJYKgX7AY/) |
+
+
+
 
 
 
