@@ -42,6 +42,15 @@ Daftar *backup* link preset dan template Alight Motion yang dikelompokkan per ka
 
 ---
 
+<div align="center">
+
+| ![Donate](https://img.shields.io/badge/💸_YANG_MAU_DONATE_LEWAT_SINI👇-ALL_PAYMENT_QRIS-FF4B4B?style=for-the-badge&labelColor=161B22) |
+| :---: |
+| <img src="https://raw.githubusercontent.com/Mora-project-ui/portfolio/refs/heads/main/assets/donate/QRIS-DONATE-ALL-PAYMENT.jpg" alt="QRIS Donate" width="720" /> |
+| ![Payment Methods](https://img.shields.io/badge/ALL_PAYMENT-DANA_%7C_OVO_%7C_GOPAY_%7C_SHOPEEPAY_%7C_MBANKING-161B22?style=flat-square) |
+
+</div>
+
 ## 📂 Struktur Repository
 
 ```text
